@@ -1,0 +1,38 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "functions": {
+    "source": "functions",
+    "runtime": "nodejs20"
+  },
+  "hosting": {
+    "site": "YOUR_PROJECT_ID",
+    "public": "public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**",
+      "**/*.py",
+      "**/*.pkl",
+      "**/*.png",
+      "**/*.md",
+      "**/*.txt",
+      "**/*.log",
+      "**/analysis/**",
+      "**/archive/**",
+      "**/battleship_bot/**",
+      "**/demos/**",
+      "**/output/**",
+      "**/placement_cache/**",
+      "**/tests/**",
+      "**/uniform_solver_cache/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

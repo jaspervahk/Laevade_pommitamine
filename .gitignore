@@ -1,0 +1,45 @@
+# Firebase
+.firebase/
+.firebaserc
+firebase-debug.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Node
+node_modules/
+
+# Data and generated artifacts
+*.csv
+*.pkl
+*.png
+placement_cache/
+uniform_solver_cache/
+output/
+
+# IDE / editor
+.cursor/
+
+# Optional: add public/firebase-config.js if you store real credentials locally
